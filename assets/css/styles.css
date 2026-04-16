@@ -1,0 +1,33 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+strong, .navbar-brand {
+  font-weight: 500;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+}
+
+/* Tarjetas: fondo oscuro y letras blancas */
+.card {
+  background-color: #1a1a1a;
+  border-color: #444;
+}
+
+.card-body {
+  color: #ffffff;
+}
+
+.card-title {
+  color: #ffffff;
+}
+
+.card .text-muted {
+  color: #aaaaaa !important;
+}
